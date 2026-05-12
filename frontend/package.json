@@ -1,0 +1,31 @@
+{
+  "name": "safevoice-frontend",
+  "version": "1.0.0",
+  "description": "SafeVoice mHealth Frontend - Mobile-First React Dashboard",
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "next lint",
+    "type-check": "tsc --noEmit"
+  },
+  "dependencies": {
+    "next": "^13.5.0",
+    "react": "^18.2.0",
+    "react-dom": "^18.2.0",
+    "tailwindcss": "^3.3.0",
+    "autoprefixer": "^10.4.16",
+    "postcss": "^8.4.31",
+    "axios": "^1.5.0",
+    "zustand": "^4.4.1",
+    "framer-motion": "^10.16.4",
+    "react-icons": "^4.11.0"
+  },
+  "devDependencies": {
+    "@types/react": "^18.2.21",
+    "@types/node": "^20.5.0",
+    "typescript": "^5.2.2",
+    "eslint": "^8.48.0",
+    "eslint-config-next": "^13.5.0"
+  }
+}
